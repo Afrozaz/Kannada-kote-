@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/6f933221-e190-4c90-b417-86fbde91d19f
+View your app in AI Studio: https://kannada-kote.vercel.app/
 
 ## Run Locally
 
